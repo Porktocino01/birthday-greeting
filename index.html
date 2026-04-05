@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday!</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            background: linear-gradient(to right, pink, purple);
+            color: white;
+            margin-top: 100px;
+        }
+        h1 {
+            font-size: 50px;
+        }
+        button {
+            padding: 15px 25px;
+            font-size: 18px;
+            background-color: white;
+            color: purple;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        #message {
+            margin-top: 30px;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🎉 Happy Birthday! 🎂</h1>
+    <p>Click the button for a surprise 💝</p>
+
+    <button onclick="showMessage()">Open Surprise</button>
+
+    <div id="message"></div>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").innerHTML =
+                "Wishing you happiness, love, and lots of cake! 🎂💖<br>From: Your Friend 😊";
+        }
+    </script>
+
+</body>
+</html>
